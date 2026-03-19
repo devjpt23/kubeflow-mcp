@@ -1,0 +1,11 @@
+[project]
+name = "kubeflow-mcp"
+version = "0.1.0"
+description = "Kubeflow MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=3.1.1",
+    "kubeflow>=0.3.0",
+    "kubernetes>=35.0.0",
+]
